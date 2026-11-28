@@ -1,6 +1,6 @@
 # DIG IT EYES — Logo Studio PRO
 
-Standalone release candidate based on the RC24 MOBILE UX MORPH build of Logo Studio PRO from DIG IT EYES Studio.
+Standalone published build based on the RC24 MOBILE UX MORPH build of Logo Studio PRO from DIG IT EYES Studio.
 
 ## Getting started
 
@@ -19,10 +19,10 @@ Export availability and performance depend on browser, GPU and codec support.
 
 Only the studio-site navigation and its host-specific language script were removed. The local language initializer now defaults to English; the document title reflects the RC24 build identifier. The graphics, embedded Living Eye payload and core rendering, animation and export scripts remain unchanged from the supplied hosting backup. All six executable inline scripts pass Node.js syntax checks. No external HTTP URLs or common API-key/private-key signatures were detected by a static scan of the main HTML and decoded embedded eye source (this is not a comprehensive security audit).
 
-A local Chromium launch was attempted, but the environment blocked file-URL navigation. Browser runtime, export, animation and mobile interaction tests remain pending. The embedded eye retains legacy variant links inside its non-interactive presentation iframe; these are not standalone navigation destinations.
+A local Chromium launch was attempted, but the environment blocked file-URL navigation. The studio owner subsequently reported that the standalone build works. Detailed independent browser, export, animation and mobile interaction tests have not been completed. The embedded eye retains legacy variant links inside its non-interactive presentation iframe; these are not standalone navigation destinations.
 
 ## License and assets
 
-Proposed release under the repository's MIT software license, subject to confirmation of redistribution rights for the embedded artwork and other assets. Studio branding does not imply a right to claim affiliation or endorsement. Third-party components, if any, retain their applicable licenses and notices. Asset provenance and third-party licensing have not been independently established; this candidate is not yet approved for public distribution.
+Software: [MIT](../LICENSE). The studio owner confirms that the software was developed from scratch and the embedded artwork was generated for the studio using ChatGPT, without knowingly reusing third-party code or artwork. The owner has authorized public distribution. This is the studio's provenance declaration, not an independent rights audit. Third-party components, if any, retain their applicable licenses and notices. Studio names and logos do not grant any right to imply affiliation or endorsement.
 
 [Studio](https://digiteyes.pl/)
