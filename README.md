@@ -2,21 +2,24 @@
 
 Selected creative technology and software quality assurance tools from DIG IT EYES Studio.
 
-The first source module, Living Eye, is now available in this repository. Further modules will be published after review.
+Living Eye and Logo Studio PRO are now available in this repository. Further modules will be published after review.
 
 ## Modules
 
 | Module | Scope | Status |
 | --- | --- | --- |
 | [Living Eye](living-eye/) | Interactive optical visualization | Published — standalone FIX 1 |
-| Logo Studio | Interactive visual composition and animation | Publication review |
+| [Logo Studio PRO](logo-studio/) | Interactive visual composition and animation | Published — RC24 standalone |
 | LUMÉ Beauty Mirror | Local canvas-based virtual makeup visualization | Asset licensing review |
 | QA Studio | Structured quality assurance workflows | Publication review |
 | QA Engine | Regression inspection for AI-assisted software development | In development; release deferred |
 
 ## Getting started
 
-For Living Eye, download [index.html](living-eye/index.html) and open it in a modern browser. See the [module documentation](living-eye/README.md) for requirements and validation notes.
+Download the corresponding standalone HTML file and open it in a modern browser:
+
+- Living Eye: [index.html](living-eye/index.html) · [documentation](living-eye/README.md)
+- Logo Studio PRO: [index.html](logo-studio/index.html) · [documentation](logo-studio/README.md)
 
 Only reviewed and explicitly selected components will be published.
 
