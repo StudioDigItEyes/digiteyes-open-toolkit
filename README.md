@@ -10,7 +10,7 @@ Living Eye and Logo Studio PRO are now available in this repository. Further mod
 | --- | --- | --- |
 | [Living Eye](living-eye/) | Interactive optical visualization | Published — standalone FIX 1 |
 | [Logo Studio PRO](logo-studio/) | Interactive visual composition and animation | Published — RC24 standalone |
-| LUMÉ Beauty Mirror | Local canvas-based virtual makeup visualization | Asset licensing review |
+| LUMÉ Beauty Mirror | Local canvas-based virtual makeup visualization | Owner-tested; publication pending |
 | QA Studio | Structured quality assurance workflows | Publication review |
 | QA Engine | Regression inspection for AI-assisted software development | In development; release deferred |
 
@@ -25,7 +25,7 @@ Only reviewed and explicitly selected components will be published.
 
 ## License
 
-See [LICENSE](LICENSE) for software licensing. Third-party components and assets retain their respective licenses and notices. Embedded graphics redistribution rights are subject to confirmation; the studio's names and logos do not grant any right to imply affiliation or endorsement.
+See [LICENSE](LICENSE) for software licensing. The studio owner confirms that the software was developed from scratch and the embedded artwork was generated for the studio using ChatGPT, without knowingly reusing third-party code or artwork. The owner has authorized public distribution. This is the studio's provenance declaration, not an independent rights audit. Third-party components, if any, retain their applicable licenses and notices. Studio names and logos do not grant any right to imply affiliation or endorsement.
 
 ## Studio
 
