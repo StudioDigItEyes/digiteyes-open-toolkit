@@ -1,6 +1,6 @@
 # LUMÉ — Beauty Mirror PRO | DIG IT EYES
 
-Standalone candidate extracted from the studio hosting backup.
+Standalone published build extracted from the studio hosting backup.
 
 ## Run locally
 
@@ -17,10 +17,10 @@ Extract the folder and open `index.html` in a modern browser. No installation, b
 
 Only the hosting-specific brand/navigation ribbon, its stylesheet and external scripts were removed. The local language initializer defaults to English. The main rendering script and embedded image data are unchanged. Both remaining inline scripts pass Node.js syntax checks. No external HTTP URLs or common API-key/private-key signatures were detected by a static scan. The embedded reference portrait was decoded and checked as a 1410 × 1180 WebP image.
 
-Local Chromium navigation was blocked by the test environment. Interactive behavior, language selection and PNG export require a browser runtime test. No public release has been made from this candidate.
+Local Chromium navigation was blocked by the test environment. The studio owner subsequently confirmed that the standalone build works. Detailed independent browser, language and PNG export tests have not been completed.
 
-## Licensing and asset clearance
+## License and assets
 
-Proposed MIT license for the original software only, subject to confirmation of all applicable rights. The reference portrait, calibrated masks and other embedded artwork are integral to this demonstration; their provenance and redistribution rights have not been independently established. Do not publicly redistribute this candidate until those rights have been confirmed. Third-party assets retain their applicable rights and notices. Studio names and logos do not grant any right to imply affiliation or endorsement.
+Software: [MIT](../LICENSE). The studio owner confirms that the software was developed from scratch and the embedded artwork was generated for the studio using ChatGPT, without knowingly reusing third-party code or artwork. The owner has authorized public distribution. This is the studio's provenance declaration, not an independent rights audit. Third-party components, if any, retain their applicable licenses and notices. Studio names and logos do not grant any right to imply affiliation or endorsement.
 
 [Studio](https://digiteyes.pl/)
