@@ -1,0 +1,26 @@
+name: Toolkit verification
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Run Technical Toolkit regression checks
+        run: node technical-toolkit/tests/core.test.cjs
+      - name: Validate launch portal and module documentation links
+        run: node presentation/verify.cjs
