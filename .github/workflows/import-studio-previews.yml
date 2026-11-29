@@ -1,0 +1,69 @@
+name: Import original studio previews
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/import-studio-previews.yml'
+
+permissions:
+  contents: write
+
+jobs:
+  import-previews:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch and validate five public studio images
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          from html.parser import HTMLParser
+          from pathlib import Path
+          from urllib.parse import urljoin, urlsplit, unquote
+          from urllib.request import urlopen, Request
+          page = "https://digiteyes.pl/demo/index.html?lang=en"
+          names = ["logo-original.png", "living-eye-preview-v383.png", "logo-studio-preview.webp", "technical-toolkit-preview.webp", "lume-preview-20261031.webp"]
+          class Images(HTMLParser):
+              def __init__(self):
+                  super().__init__()
+                  self.sources = []
+                  self.base = None
+              def handle_starttag(self, tag, attrs):
+                  a = dict(attrs)
+                  if tag == "base" and a.get("href") and self.base is None:
+                      self.base = a["href"]
+                  if tag == "img" and a.get("src"):
+                      self.sources.append(a["src"])
+          def fetch(url, maximum):
+              assert urlsplit(url).scheme == "https" and urlsplit(url).hostname in ("digiteyes.pl","www.digiteyes.pl"), url
+              with urlopen(Request(url, headers={"User-Agent": "DIG-IT-EYES-Open-Toolkit/1.0"}), timeout=15) as response:
+                  assert urlsplit(response.geturl()).hostname in ("digiteyes.pl","www.digiteyes.pl")
+                  data = response.read(maximum + 1)
+                  assert 0 < len(data) <= maximum
+                  return data
+          parser = Images()
+          parser.feed(fetch(page, 8_000_000).decode("utf-8", errors="replace"))
+          base = urljoin(page, parser.base or page)
+          out = Path("presentation/studio")
+          out.mkdir(parents=True, exist_ok=True)
+          for name in names:
+              refs = [src for src in parser.sources if unquote(urlsplit(src).path).rsplit("/",1)[-1] == name]
+              assert refs, "No matching image in studio HTML: " + name
+              url = urljoin(base, refs[0])
+              data = fetch(url, 5_000_000)
+              if name.endswith(".png"):
+                  assert data[:8] == b"\x89PNG\r\n\x1a\n" and data[12:16] == b"IHDR", name
+              else:
+                  assert data[:4] == b"RIFF" and data[8:12] == b"WEBP", name
+              (out / name).write_bytes(data)
+              print(name, len(data), "bytes", flush=True)
+          PY
+      - name: Save verified originals to isolated import branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- presentation/studio
+          git commit -m "Import original public studio preview images"
+          git push origin HEAD:refs/heads/studio-preview-import-20261129
