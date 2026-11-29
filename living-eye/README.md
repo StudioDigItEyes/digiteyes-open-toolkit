@@ -1,8 +1,8 @@
 # Living Eye — DIG IT EYES
 
-![Living Eye — conceptual illustration](../presentation/living-eye.svg)
+![Living Eye — studio project preview](https://digiteyes.pl/demo/living-eye-preview-v383.png)
 
-[← Open Toolkit](../README.md) · [Source](index.html) · [Report an issue](https://github.com/StudioDigItEyes/digiteyes-open-toolkit/issues/new)
+[← Open Toolkit](../README.md) · [Launch live](https://studiodigiteyes.github.io/digiteyes-open-toolkit/living-eye/index.html) · [Source](index.html) · [Report an issue](https://github.com/StudioDigItEyes/digiteyes-open-toolkit/issues/new)
 
 ## Overview
 

@@ -1,8 +1,8 @@
 # DIG IT EYES — Technical Toolkit V30.1 FIX 1
 
-![Technical Toolkit — conceptual illustration](../presentation/technical-toolkit.svg)
+![Technical Toolkit — studio project preview](https://digiteyes.pl/demo/technical-toolkit-preview.webp)
 
-[← Open Toolkit](../README.md) · [Source](index.html) · [Report an issue](https://github.com/StudioDigItEyes/digiteyes-open-toolkit/issues/new)
+[← Open Toolkit](../README.md) · [Launch live](https://studiodigiteyes.github.io/digiteyes-open-toolkit/technical-toolkit/index.html) · [Source](index.html) · [Report an issue](https://github.com/StudioDigItEyes/digiteyes-open-toolkit/issues/new)
 
 ## Overview
 

@@ -12,7 +12,7 @@ for (const slug of modules) {
   assert.ok(fs.existsSync(path.join(root,slug,'README.md')), slug);
   assert.ok(html.includes('href="'+slug+'/index.html"'), 'missing launch link: '+slug);
   assert.ok(readme.includes(']('+slug+'/)'), 'missing README module: '+slug);
-  assert.ok(fs.existsSync(path.join(root,'presentation',slug+'.svg')), 'missing artwork: '+slug);
+  assert.ok(html.includes('https://digiteyes.pl/demo/'), 'missing studio preview references');
   console.log('PASS module:',slug);
 }
 for (const match of html.matchAll(/(?:href|src)="([^"]+)"/g)) {

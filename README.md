@@ -1,8 +1,8 @@
 <div align="center">
 
-![DIG IT EYES Open Toolkit — creative technology and practical tools](presentation/cover.svg)
+<a href="https://studiodigiteyes.github.io/digiteyes-open-toolkit/"><img src="https://digiteyes.pl/demo/logo-original.png" alt="DIG IT EYES" width="250"></a>
 
-[Explore the modules](#the-toolkit) · [Get started](#get-started) · [Validation](#validation--limitations) · [Contribute](CONTRIBUTING.md) · [Studio](https://digiteyes.pl/)
+[**Launch the live toolkit**](https://studiodigiteyes.github.io/digiteyes-open-toolkit/) · [Explore the modules](#the-toolkit) · [Get started](#get-started) · [Validation](#validation--limitations) · [Contribute](CONTRIBUTING.md) · [Studio](https://digiteyes.pl/)
 
 </div>
 
@@ -18,54 +18,54 @@ The collection is an early public release of selected studio projects, not a cla
 <tr>
 <td width="50%" valign="top">
 
-[![Living Eye conceptual illustration](presentation/living-eye.svg)](living-eye/)
+[![Living Eye — studio project preview](https://digiteyes.pl/demo/living-eye-preview-v383.png)](https://studiodigiteyes.github.io/digiteyes-open-toolkit/living-eye/index.html)
 
 ### [Living Eye](living-eye/)
 
 Interactive gaze, pupils, blinking and optical behaviors. WebGL2 animation with a static fallback.
 
-**v3.8.3 · FIX 1** · [Source](living-eye/index.html) · [Guide](living-eye/README.md)
+**v3.8.3 · FIX 1** · [Launch](https://studiodigiteyes.github.io/digiteyes-open-toolkit/living-eye/index.html) · [Source](living-eye/index.html) · [Guide](living-eye/README.md)
 
 </td>
 <td width="50%" valign="top">
 
-[![Logo Studio conceptual illustration](presentation/logo-studio.svg)](logo-studio/)
+[![Logo Studio PRO — studio project preview](https://digiteyes.pl/demo/logo-studio-preview.webp)](https://studiodigiteyes.github.io/digiteyes-open-toolkit/logo-studio/index.html)
 
 ### [Logo Studio PRO](logo-studio/)
 
 Import artwork, explore geometry, particles, materials, morphs and motion timelines.
 
-**RC24** · [Source](logo-studio/index.html) · [Guide](logo-studio/README.md)
+**RC24** · [Launch](https://studiodigiteyes.github.io/digiteyes-open-toolkit/logo-studio/index.html) · [Source](logo-studio/index.html) · [Guide](logo-studio/README.md)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-[![LUMÉ conceptual illustration](presentation/lume-beauty-mirror.svg)](lume-beauty-mirror/)
+[![LUMÉ Beauty Mirror PRO — studio project preview](https://digiteyes.pl/demo/lume-preview-20261031.webp)](https://studiodigiteyes.github.io/digiteyes-open-toolkit/lume-beauty-mirror/index.html)
 
 ### [LUMÉ Beauty Mirror](lume-beauty-mirror/)
 
 Canvas-based makeup styling and comparisons on a fixed reference portrait; PNG export.
 
-**Standalone** · [Source](lume-beauty-mirror/index.html) · [Guide](lume-beauty-mirror/README.md)
+**Standalone** · [Launch](https://studiodigiteyes.github.io/digiteyes-open-toolkit/lume-beauty-mirror/index.html) · [Source](lume-beauty-mirror/index.html) · [Guide](lume-beauty-mirror/README.md)
 
 </td>
 <td width="50%" valign="top">
 
-[![Technical Toolkit conceptual illustration](presentation/technical-toolkit.svg)](technical-toolkit/)
+[![Technical Toolkit — studio project preview](https://digiteyes.pl/demo/technical-toolkit-preview.webp)](https://studiodigiteyes.github.io/digiteyes-open-toolkit/technical-toolkit/index.html)
 
 ### [Technical Toolkit](technical-toolkit/)
 
 33 utilities in six categories, including bicycle, workshop, energy and financial estimates.
 
-**V30.1 FIX 1** · [Source](technical-toolkit/index.html) · [Guide](technical-toolkit/README.md)
+**V30.1 FIX 1** · [Launch](https://studiodigiteyes.github.io/digiteyes-open-toolkit/technical-toolkit/index.html) · [Source](technical-toolkit/index.html) · [Guide](technical-toolkit/README.md)
 
 </td>
 </tr>
 </table>
 
-*The module artwork is illustrative, not a screenshot or evidence of a runtime test.*
+*Original product previews from the studio's public website; previews may show earlier builds. Launch links run the current standalone releases in this repository.*
 
 ## Get started
 
