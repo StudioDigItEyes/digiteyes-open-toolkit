@@ -1,6 +1,6 @@
 # DIG IT EYES — Technical Toolkit V30.1 FIX 1
 
-Standalone review build derived from the studio's V30 hosting backup. It contains 33 embedded tools in six categories, including bicycle/workshop calculators, energy and battery estimates, financial utilities and everyday organizers. English is the first-run language for the public edition; Polish remains available. The language preference is stored separately from earlier versions. An explicit valid `?lang=pl` or `?lang=en` overrides that preference.
+Standalone published build derived from the studio's V30 hosting backup. It contains 33 embedded tools in six categories, including bicycle/workshop calculators, energy and battery estimates, financial utilities and everyday organizers. English is the first-run language for the public edition; Polish remains available. The language preference is stored separately from earlier versions. An explicit valid `?lang=pl` or `?lang=en` overrides that preference.
 
 ## Run
 
@@ -30,12 +30,14 @@ Run `node tests/core.test.cjs` with Node.js. The tests extract the actual embedd
 - VAT UI calculation, language switch and tool close passed. Currency and weather display tests passed with controlled mock API responses, not live service data.
 - Direct file navigation was blocked by the test environment. GPU rendering, visual behavior of the locally bundled animated badge, live API access, long-term browser storage, full English coverage and exhaustive calculation accuracy have not been independently validated. Some dynamic weather messages remain in Polish.
 
+The studio owner subsequently confirmed that the FIX 1 build works locally, including the corrected startup language and removal of portfolio navigation. This is a user-reported check, not an exhaustive independent validation.
+
 ## Safety and scope
 
 These tools provide estimates and mathematical assistance, not certification of mechanical or electrical safety. Manufacturer specifications and measurements take precedence. In particular, pressure, torque, battery condition, chain length and other workshop calculations require appropriate domain-specific validation before being relied upon. The regression tests are a limited technical check, not a complete accuracy or safety audit.
 
 ## License and assets
 
-Proposed distribution under the DIG IT EYES Open Toolkit repository's MIT software license, subject to owner approval of this review build. The studio owner states that the studio's original code was developed from scratch and artwork generated for the studio using ChatGPT. This is a provenance declaration, not an independent rights audit. External services and fonts remain subject to their own terms. Studio branding does not imply affiliation or endorsement.
+Software: [MIT](../LICENSE). The studio owner approved publication of FIX 1. The studio owner states that the studio's original code was developed from scratch and artwork generated for the studio using ChatGPT. This is a provenance declaration, not an independent rights audit. External services and fonts remain subject to their own terms. Studio branding does not imply affiliation or endorsement.
 
 [Studio](https://digiteyes.pl/) · [Open Toolkit](https://github.com/StudioDigItEyes/digiteyes-open-toolkit)
