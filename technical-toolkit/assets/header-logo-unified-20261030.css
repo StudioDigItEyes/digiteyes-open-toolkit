@@ -1,0 +1,19 @@
+/* DIG IT EYES · unified logo LAB & Technical Toolkit · v20261030/3 */
+body.sc-lab .topbar>a.brand.die-brand.die-brand-static{
+  display:flex!important;align-items:center!important;flex:none!important;
+  gap:0!important;max-width:none!important;line-height:0!important;
+  background:transparent!important;border:0!important;box-shadow:none!important;
+}
+body.sc-lab .topbar>a.brand.die-brand.die-brand-static>img.die-static-logo{
+  display:block!important;width:238px!important;max-width:min(24vw,238px)!important;
+  height:auto!important;max-height:55px!important;object-fit:contain!important;
+  background:transparent!important;border:0!important;filter:none!important;
+}
+@media(max-width:1050px){body.sc-lab .topbar>a.brand.die-brand.die-brand-static>img.die-static-logo{width:190px!important;max-width:27vw!important}}
+@media(max-width:760px){body.sc-lab .topbar>a.brand.die-brand.die-brand-static>img.die-static-logo{width:154px!important;max-width:37vw!important}}
+@media(max-width:440px){body.sc-lab .topbar>a.brand.die-brand.die-brand-static>img.die-static-logo{width:126px!important;max-width:38vw!important}}
+/* Toolkit is a standalone page with its own original header and navigation. */
+.mast a.brand.die-toolkit-brand-logo{display:flex;align-items:center;gap:0;line-height:0}
+.mast a.brand.die-toolkit-brand-logo img{display:block;width:228px;max-width:min(30vw,228px);height:auto;max-height:55px;object-fit:contain;filter:none;background:transparent}
+@media(max-width:800px){.mast a.brand.die-toolkit-brand-logo img{width:166px;max-width:42vw}}
+@media(max-width:490px){.mast a.brand.die-toolkit-brand-logo img{width:126px;max-width:46vw}}

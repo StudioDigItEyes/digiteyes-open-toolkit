@@ -1,0 +1,91 @@
+/* DIG IT EYES · Original Logo Studio PRO header badge · 2026-10-30 V5
+   Single reusable badge for LAB (and its DJ/Memory/ClubGrid views) and Toolkit.
+   The live scene is from Logo Studio PRO, not the older /assets/living-logo-v383-b.html.
+   350x104 inner viewport and 1100x550 / .243 frame match that production badge. */
+.topbar a.dei-studio-header-logo,
+.mast a.dei-studio-header-logo{
+  box-sizing:border-box!important;
+  display:flex!important;
+  align-items:center!important;
+  justify-content:flex-start!important;
+  flex:0 0 auto!important;
+  gap:0!important;
+  padding:0!important;
+  margin:0!important;
+  width:259px!important;
+  max-width: min(34vw,259px)!important;
+  height:77px!important;
+  min-height:0!important;
+  border:0!important;
+  background:transparent!important;
+  line-height:0!important;
+  overflow:visible!important;
+}
+.dei-studio-badge-viewport{
+  position:relative!important;
+  display:block!important;
+  flex:none!important;
+  width:259px!important;
+  height:77px!important;
+  max-width:100%!important;
+  overflow:hidden!important;
+  border-radius:10px!important;
+  background:rgba(7,9,18,.90)!important;
+  isolation:isolate;
+}
+.dei-studio-badge-inner{
+  position:absolute!important;
+  display:block!important;
+  top:0!important;left:0!important;
+  width:350px!important;height:104px!important;
+  overflow:hidden!important;
+  transform:scale(.74)!important;
+  transform-origin:top left!important;
+  border-radius:14px!important;
+  border:1px solid rgba(108,174,241,.16)!important;
+  background:rgba(7,9,18,.87)!important;
+  box-shadow:inset 0 0 0 1px rgba(108,174,241,.05)!important;
+}
+.dei-studio-badge-inner>iframe{
+  position:absolute!important;
+  display:block!important;
+  top:-22px!important;
+  left:9px!important;
+  width:1100px!important;
+  height:550px!important;
+  max-width:none!important;
+  border:0!important;
+  padding:0!important;
+  margin:0!important;
+  background:#030712!important;
+  transform:scale(.243)!important;
+  transform-origin:top left!important;
+  pointer-events:none!important;
+  overflow:hidden!important;
+}
+/* Toolkit masthead gets enough vertical room for the badge and its lower edge. */
+.mast:has(> a.dei-studio-header-logo){min-height:90px!important;height:90px!important;overflow:visible!important}
+/* Existing responsive CSS targets .brand and .die-live-eye; the badge avoids
+   both older image/iframe styling paths, including any masking and crop rules. */
+@media(max-width:900px){
+  .topbar a.dei-studio-header-logo,.mast a.dei-studio-header-logo{
+    width:222px!important;max-width:min(45vw,222px)!important;height:66px!important;
+  }
+  .dei-studio-badge-viewport{width:222px!important;height:66px!important}
+  .dei-studio-badge-inner{transform:scale(.6342857143)!important}
+}
+@media(max-width:600px){
+  .mast:has(> a.dei-studio-header-logo){min-height:78px!important;height:78px!important}
+  .topbar a.dei-studio-header-logo,.mast a.dei-studio-header-logo{
+    width:170px!important;max-width:min(47vw,170px)!important;height:51px!important;
+  }
+  .dei-studio-badge-viewport{width:170px!important;height:51px!important}
+  .dei-studio-badge-inner{transform:scale(.4857142857)!important}
+}
+@media(max-width:390px){
+  .topbar a.dei-studio-header-logo,.mast a.dei-studio-header-logo{
+    width:150px!important;max-width:46vw!important;height:45px!important;
+  }
+  .dei-studio-badge-viewport{width:150px!important;height:45px!important}
+  .dei-studio-badge-inner{transform:scale(.4285714286)!important}
+}
