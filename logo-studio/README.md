@@ -1,5 +1,18 @@
 # DIG IT EYES — Logo Studio PRO
 
+![Logo Studio PRO — conceptual illustration](../presentation/logo-studio.svg)
+
+[← Open Toolkit](../README.md) · [Source](index.html) · [Report an issue](https://github.com/StudioDigItEyes/digiteyes-open-toolkit/issues/new)
+
+## Overview
+
+Import artwork and experiment with geometry, materials, particles, morphing and motion. A standalone visual studio with project and export controls.
+
+**Build:** RC24  
+**Scope:** WebGL2 · Motion · EN / PL
+
+**Known limitation:** Animation and export depend on graphics and codec support; fallback is static.
+
 Standalone published build based on the RC24 MOBILE UX MORPH build of Logo Studio PRO from DIG IT EYES Studio.
 
 ## Getting started

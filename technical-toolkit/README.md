@@ -1,5 +1,18 @@
 # DIG IT EYES — Technical Toolkit V30.1 FIX 1
 
+![Technical Toolkit — conceptual illustration](../presentation/technical-toolkit.svg)
+
+[← Open Toolkit](../README.md) · [Source](index.html) · [Report an issue](https://github.com/StudioDigItEyes/digiteyes-open-toolkit/issues/new)
+
+## Overview
+
+A console of 33 tools across six categories, from bicycle and workshop estimates to everyday calculations and organizers.
+
+**Build:** V30.1 FIX 1  
+**Scope:** 33 tools · Node.js regression tests · EN / PL
+
+**Known limitation:** Estimates only; exhaustive accuracy and live service behavior are not validated.
+
 Standalone published build derived from the studio's V30 hosting backup. It contains 33 embedded tools in six categories, including bicycle/workshop calculators, energy and battery estimates, financial utilities and everyday organizers. English is the first-run language for the public edition; Polish remains available. The language preference is stored separately from earlier versions. An explicit valid `?lang=pl` or `?lang=en` overrides that preference.
 
 ## Run
@@ -24,7 +37,7 @@ Extract the complete `technical-toolkit` directory and open `index.html` in a mo
 
 Run `node tests/core.test.cjs` with Node.js. The tests extract the actual embedded calculation code from `index.html`; no dependencies are required.
 
-- 24/24 regression checks passed (including the catalog size and the five original failing cases).
+- 30/30 regression checks passed in FIX 1, including the original 24 checks plus six language/navigation checks.
 - 33/33 tools opened in isolated Chromium with no JavaScript page errors, after the changes.
 - 315/315 inline executable script occurrences in the main document and 33 embedded tool documents passed syntax checks (21 unique scripts). The bundled badge was not included in this count.
 - VAT UI calculation, language switch and tool close passed. Currency and weather display tests passed with controlled mock API responses, not live service data.

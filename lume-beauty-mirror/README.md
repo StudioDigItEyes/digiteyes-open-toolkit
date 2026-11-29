@@ -1,5 +1,18 @@
 # LUMÉ — Beauty Mirror PRO | DIG IT EYES
 
+![LUMÉ Beauty Mirror — conceptual illustration](../presentation/lume-beauty-mirror.svg)
+
+[← Open Toolkit](../README.md) · [Source](index.html) · [Report an issue](https://github.com/StudioDigItEyes/digiteyes-open-toolkit/issues/new)
+
+## Overview
+
+Explore makeup colors, intensity, presets and A/B comparisons on a calibrated reference portrait. Export a styled PNG locally.
+
+**Build:** Standalone  
+**Scope:** Canvas · PNG export · EN / PL / NL
+
+**Known limitation:** Fixed reference portrait; no live camera, own-photo AR or booking service.
+
 Standalone published build extracted from the studio hosting backup.
 
 ## Run locally

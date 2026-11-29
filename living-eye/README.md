@@ -1,5 +1,18 @@
 # Living Eye — DIG IT EYES
 
+![Living Eye — conceptual illustration](../presentation/living-eye.svg)
+
+[← Open Toolkit](../README.md) · [Source](index.html) · [Report an issue](https://github.com/StudioDigItEyes/digiteyes-open-toolkit/issues/new)
+
+## Overview
+
+An interactive optical visualization with controllable gaze, pupil, blinking and behavioral presets. Explore an animated eye with a WebGL2 renderer and static fallback.
+
+**Build:** v3.8.3 · FIX 1  
+**Scope:** WebGL2 · Embedded assets · EN / PL / NL
+
+**Known limitation:** Animated rendering requires WebGL2; no independent exhaustive runtime validation.
+
 Standalone interactive optical visualization from DIG IT EYES Studio (v3.8.3).
 
 Open `index.html` directly in a modern browser. All rendering assets are embedded. WebGL2 is needed for the animated optical renderer; a static fallback is provided. Built-in language selection remains available.
