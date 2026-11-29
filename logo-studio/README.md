@@ -1,6 +1,6 @@
 # DIG IT EYES — Logo Studio PRO
 
-![Logo Studio PRO — studio project preview](https://digiteyes.pl/demo/logo-studio-preview.webp)
+![Logo Studio PRO — studio project preview](../presentation/studio/logo-studio-preview.webp)
 
 [← Open Toolkit](../README.md) · [Launch live](https://studiodigiteyes.github.io/digiteyes-open-toolkit/logo-studio/index.html) · [Source](index.html) · [Report an issue](https://github.com/StudioDigItEyes/digiteyes-open-toolkit/issues/new)
 

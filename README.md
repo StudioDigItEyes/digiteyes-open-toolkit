@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://studiodigiteyes.github.io/digiteyes-open-toolkit/"><img src="https://digiteyes.pl/demo/logo-original.png" alt="DIG IT EYES" width="250"></a>
+<a href="https://studiodigiteyes.github.io/digiteyes-open-toolkit/"><img src="presentation/studio/logo-original.png" alt="DIG IT EYES" width="250"></a>
 
 [**Launch the live toolkit**](https://studiodigiteyes.github.io/digiteyes-open-toolkit/) · [Explore the modules](#the-toolkit) · [Get started](#get-started) · [Validation](#validation--limitations) · [Contribute](CONTRIBUTING.md) · [Studio](https://digiteyes.pl/)
 
@@ -18,7 +18,7 @@ The collection is an early public release of selected studio projects, not a cla
 <tr>
 <td width="50%" valign="top">
 
-[![Living Eye — studio project preview](https://digiteyes.pl/demo/living-eye-preview-v383.png)](https://studiodigiteyes.github.io/digiteyes-open-toolkit/living-eye/index.html)
+[![Living Eye — studio project preview](presentation/studio/living-eye-preview-v383.png)](https://studiodigiteyes.github.io/digiteyes-open-toolkit/living-eye/index.html)
 
 ### [Living Eye](living-eye/)
 
@@ -29,7 +29,7 @@ Interactive gaze, pupils, blinking and optical behaviors. WebGL2 animation with 
 </td>
 <td width="50%" valign="top">
 
-[![Logo Studio PRO — studio project preview](https://digiteyes.pl/demo/logo-studio-preview.webp)](https://studiodigiteyes.github.io/digiteyes-open-toolkit/logo-studio/index.html)
+[![Logo Studio PRO — studio project preview](presentation/studio/logo-studio-preview.webp)](https://studiodigiteyes.github.io/digiteyes-open-toolkit/logo-studio/index.html)
 
 ### [Logo Studio PRO](logo-studio/)
 
@@ -42,7 +42,7 @@ Import artwork, explore geometry, particles, materials, morphs and motion timeli
 <tr>
 <td width="50%" valign="top">
 
-[![LUMÉ Beauty Mirror PRO — studio project preview](https://digiteyes.pl/demo/lume-preview-20261031.webp)](https://studiodigiteyes.github.io/digiteyes-open-toolkit/lume-beauty-mirror/index.html)
+[![LUMÉ Beauty Mirror PRO — studio project preview](presentation/studio/lume-preview-20261031.webp)](https://studiodigiteyes.github.io/digiteyes-open-toolkit/lume-beauty-mirror/index.html)
 
 ### [LUMÉ Beauty Mirror](lume-beauty-mirror/)
 
@@ -53,7 +53,7 @@ Canvas-based makeup styling and comparisons on a fixed reference portrait; PNG e
 </td>
 <td width="50%" valign="top">
 
-[![Technical Toolkit — studio project preview](https://digiteyes.pl/demo/technical-toolkit-preview.webp)](https://studiodigiteyes.github.io/digiteyes-open-toolkit/technical-toolkit/index.html)
+[![Technical Toolkit — studio project preview](presentation/studio/technical-toolkit-preview.webp)](https://studiodigiteyes.github.io/digiteyes-open-toolkit/technical-toolkit/index.html)
 
 ### [Technical Toolkit](technical-toolkit/)
 

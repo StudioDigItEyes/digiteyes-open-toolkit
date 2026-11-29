@@ -1,6 +1,6 @@
 # LUMÉ — Beauty Mirror PRO | DIG IT EYES
 
-![LUMÉ Beauty Mirror PRO — studio project preview](https://digiteyes.pl/demo/lume-preview-20261031.webp)
+![LUMÉ Beauty Mirror PRO — studio project preview](../presentation/studio/lume-preview-20261031.webp)
 
 [← Open Toolkit](../README.md) · [Launch live](https://studiodigiteyes.github.io/digiteyes-open-toolkit/lume-beauty-mirror/index.html) · [Source](index.html) · [Report an issue](https://github.com/StudioDigItEyes/digiteyes-open-toolkit/issues/new)
 
